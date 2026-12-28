@@ -15,96 +15,277 @@
     main { max-width: 720px; margin: 0 auto; }
     h1 { font-size: 28px; margin: 0 0 4px; }
     h2 { font-size: 18px; margin: 34px 0 8px; border-bottom: 2px solid var(--gold); display: inline-block; padding-bottom: 2px; }
+    h3 { font-size: 17px; margin: 0 0 10px; }
     .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
-    p, li { font-size: 16px; }
-    a { color: var(--gold); }
+    p, li, dt, dd { font-size: 16px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--gold); overflow-wrap: anywhere; }
     .note { background: #fff; border: 1px solid #eee; border-left: 3px solid var(--gold); padding: 14px 16px; border-radius: 6px; }
+    .item { background: #fff; border: 1px solid #eee; border-radius: 6px; padding: 16px; margin: 14px 0; }
+    .item dl { display: grid; grid-template-columns: 104px 1fr; gap: 10px 16px; margin: 0; }
+    .item dt { font-weight: 600; }
+    .item dd { margin: 0; }
+    .item dd ul { margin: 0; padding-left: 20px; }
     footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 560px) {
+      .item dl { display: block; }
+      .item dt { margin-top: 12px; }
+      .item dt:first-child { margin-top: 0; }
+    }
   </style>
 </head>
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Phily · Last updated: [28/06/2026]</p>
+  <p class="updated">Phily · Last updated: 24 December 2026</p>
 
   <p class="note">
-    <strong>In short:</strong> Phily runs entirely on your device. It does not collect,
-    store on our servers, or transmit your personal information. Your photos, videos,
-    and camera feed never leave your device except when <em>you</em> choose to save or
-    share them.
+    <strong>In short:</strong> Your photos and videos are never sent to us, and you don't
+    need an account. If you choose to sign in or send feedback, we store what you give us.
+    The App also sends a small amount of technical data so it can work. This page says what,
+    where and for how long. We don't show ads, sell your data or track you across other apps
+    and websites.
   </p>
 
   <h2>Who we are</h2>
   <p>
-    Phily (the "App") is a composition-aware camera developed by [Lanxin Yan]
-    ("we", "us"). This policy explains how the App handles information. If you have
-    questions, contact us at <a href="mailto:[lanxin.yan10@gmail.com]">[lanxin.yan10@gmail.com]</a>.
+    Phily (the "App") is a composition camera made by Lanxin Yan, an independent developer
+    in the United Kingdom ("we", "us"). We decide how your personal data is used, which
+    makes us its controller under UK data protection law. You can reach us at
+    <a href="mailto:lanxin.yan10@gmail.com">lanxin.yan10@gmail.com</a>. If you use the App
+    on an iPad, read "phone" on this page as your iPad.
   </p>
 
-  <h2>Information we collect</h2>
+  <h2>What stays on your phone</h2>
+  <p>The App uses these to work. None of them is sent to us.</p>
+  <ul>
+    <li><strong>Camera and microphone.</strong> To show the live guides and record your
+      photos and videos.</li>
+    <li><strong>Photo library.</strong> To show, edit and delete your shots in the gallery,
+      and to save new ones. If you use iCloud Photos, Apple stores copies under its own
+      terms.</li>
+    <li><strong>Faces, people, pets and cars.</strong> The App looks for faces, people,
+      cats, dogs and cars in the camera picture so the guides can line up with them, and
+      checks new photos for closed eyes. This happens on your phone. The App doesn't work out who anyone is,
+      and it doesn't keep any face data.</li>
+    <li><strong>Location.</strong> If you allow it, the App adds the place to your photos
+      and videos, so they appear on the map in Apple's Photos app.</li>
+    <li><strong>QR codes.</strong> Read on your phone. Nothing opens until you tap it.</li>
+    <li><strong>Settings and shot history.</strong> Your camera settings, the guide and
+      filter used for each shot and when you took it, and whether you have Phily Pro.</li>
+    <li><strong>Notifications.</strong> If you allow them, your phone schedules one note a
+      month. They don't come from a server.</li>
+  </ul>
   <p>
-    We do <strong>not</strong> collect, sell, or share personal information. The App has
-    no accounts, no sign-in, and no analytics or advertising trackers. We do not have
-    servers that receive your data.
+    Deleting the App removes its settings and shot history. Your photos stay in your photo
+    library. The date your free trial began, and your sign-in if you haven't signed out,
+    stay in your phone's secure storage, called the Keychain.
   </p>
 
-  <h2>Camera &amp; microphone</h2>
+  <h2>What we collect</h2>
   <p>
-    The App uses your camera to display live composition guides and to capture the photos
-    and videos you take, and the microphone to record audio with your videos. This media
-    is processed on your device in real time. It is not uploaded to us and is only saved
-    or shared when you choose to.
+    Signing in and sending feedback are optional. The camera and gallery work without them.
+    The free trial check and the technical data are automatic.
   </p>
 
-  <h2>Photo library</h2>
+  <section class="item">
+    <h3>If you sign in</h3>
+    <dl>
+      <dt>What</dt>
+      <dd>Your email address, and your name if your sign-in service shares it. With Google,
+        also a link to your profile picture. We also hold an account ID, which service you
+        used, and when you signed up and last signed in. We never see your Apple or Google
+        password. With Apple, you can hide your email address.</dd>
+      <dt>Why</dt>
+      <dd>To give you an account, link your feedback to it, and fill in your email address
+        if you ask for a reply.</dd>
+      <dt>Where</dt>
+      <dd>Firebase Authentication, which Google runs in the United States. For security,
+        Google also records your IP address and device type when you sign in, and keeps the
+        IP address for a few weeks. If the sign-in link we email you opens in a web browser,
+        Google's web hosting also records your IP address, and keeps it for a few months.</dd>
+      <dt>Kept</dt>
+      <dd>Until you delete your account. Google then clears it from its systems, including
+        backups, within 180 days.</dd>
+      <dt>Legal basis</dt>
+      <dd>Contract: we need it to provide the account you asked for.</dd>
+    </dl>
+  </section>
+
+  <section class="item">
+    <h3>If you send feedback</h3>
+    <dl>
+      <dt>What</dt>
+      <dd>Your message, your App and iOS versions, and the guide you came from, if any. If
+        you're signed in, your account ID. We take your email address, and a record of your
+        permission, only if you switch on "You can reply to me about this".</dd>
+      <dt>Why</dt>
+      <dd>To read it, fix problems and improve the App. We use your email address only to
+        answer that message.</dd>
+      <dt>Where</dt>
+      <dd>Our database in London, run by Google (Firebase). Telegram tells us when feedback
+        arrives. That alert gives the type of feedback, whether we may reply, the App and
+        iOS versions, the guide and a reference. It never includes your message, email
+        address or account ID.</dd>
+      <dt>Kept</dt>
+      <dd>24 months, then deleted automatically. If you sent it while signed in, deleting
+        your account deletes it sooner.</dd>
+      <dt>Spam limit</dt>
+      <dd>For a day or two, we keep a count of messages sent, stored against your account ID
+        or a scrambled form of your IP address.</dd>
+      <dt>Legal basis</dt>
+      <dd>Legitimate interests: improving the App, fixing faults and preventing spam. For
+        your email address: your consent, which you can withdraw at any time.</dd>
+    </dl>
+  </section>
+
+  <section class="item">
+    <h3>When your free trial starts</h3>
+    <dl>
+      <dt>What</dt>
+      <dd>A code from Apple that stands for your phone, and the month your trial
+        began.</dd>
+      <dt>Why</dt>
+      <dd>To check whether this phone has already had a free trial.</dd>
+      <dt>Where</dt>
+      <dd>Our server in London passes the code to Apple. Apple stores a yes-or-no marker for
+        the phone and the month it was set. The code doesn't tell us who you are.</dd>
+      <dt>Kept</dt>
+      <dd>We don't keep the code. The result is saved on your phone, and Apple keeps the
+        marker.</dd>
+      <dt>Legal basis</dt>
+      <dd>Legitimate interests: offering each phone one free trial.</dd>
+    </dl>
+  </section>
+
+  <section class="item">
+    <h3>If you buy Phily Pro</h3>
+    <dl>
+      <dt>What</dt>
+      <dd>Whether you have an active purchase, and which one. Apple takes the payment, so we
+        never see your card details.</dd>
+      <dt>Why</dt>
+      <dd>To unlock Phily Pro.</dd>
+      <dt>Where</dt>
+      <dd>On your phone and with Apple. Apple also gives us sales reports that don't name
+        you.</dd>
+      <dt>Kept</dt>
+      <dd>On your phone until you delete the App. Apple keeps its own records under
+        <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</dd>
+      <dt>Legal basis</dt>
+      <dd>Contract: we need it to give you what you bought.</dd>
+    </dl>
+  </section>
+
+  <section class="item">
+    <h3>Technical data</h3>
+    <dl>
+      <dt>What</dt>
+      <dd>
+        <ul>
+          <li><strong>Face detection (Google ML Kit).</strong> Your pictures and the results
+            stay on your phone. The software does send Google technical data: your phone
+            model and iOS version, the App version, an ID for this copy of the App, how it's
+            set up, how it performs and any errors.</li>
+          <li><strong>Typefaces (Google Fonts).</strong> The App downloads its typefaces from
+            Google the first time it needs them, so Google receives your IP address.</li>
+          <li><strong>Our server (Firebase).</strong> When the App contacts our server, Google
+            uses your IP address to deliver the request. Apple and Google also check that it
+            comes from a genuine copy of the App.</li>
+        </ul>
+      </dd>
+      <dt>Why</dt>
+      <dd>To run the App, find faults and block misuse.</dd>
+      <dt>Kept</dt>
+      <dd>Our server's logs keep your IP address for 30 days. Google and Apple keep the rest
+        under their own policies.</dd>
+      <dt>Legal basis</dt>
+      <dd>Legitimate interests: running the App reliably and securely.</dd>
+    </dl>
+  </section>
+
+  <h2>Who else handles your data</h2>
+  <ul>
+    <li><strong>Google</strong> runs our server, database and sign-in (Firebase) on our
+      behalf. For Google Sign-In, ML Kit and Google Fonts, it follows
+      <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+    <li><strong>Apple</strong> handles Sign in with Apple, purchases and the free trial
+      check, under
+      <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    <li><strong>Telegram</strong> carries the alert that feedback has arrived. It doesn't
+      receive your message, email address or account ID.</li>
+  </ul>
   <p>
-    With your permission, the App accesses your photo library so you can browse and manage
-    your shots in the in-app gallery, and saves the photos and videos you capture back to
-    your library. The App does not upload, copy, or transmit your library elsewhere.
+    We don't share your data with anyone else unless the law requires it. We only use
+    services that we're satisfied give your data the same or equal protection as this
+    policy.
   </p>
 
-  <h2>On-device processing</h2>
+  <h2>Data outside the UK</h2>
   <p>
-    To suggest framing, the App detects subjects (such as faces) using on-device machine
-    learning. This analysis happens entirely on your device, is used only to draw the live
-    guides, and is never stored or sent anywhere.
+    Feedback is stored in London. Google keeps sign-in accounts in the United States, and
+    may handle technical data there and in other countries. Google is certified under the UK
+    Extension to the EU–US Data Privacy Framework, which UK law accepts as protecting
+    personal data. For other countries it uses standard contract clauses.
   </p>
 
-  <h2>Purchases &amp; subscriptions</h2>
+  <h2>Your rights</h2>
+  <p>You can ask us to:</p>
+  <ul>
+    <li>give you a copy of your data</li>
+    <li>correct it</li>
+    <li>delete it</li>
+    <li>limit how we use it</li>
+    <li>pass it to you or another service in a portable format</li>
+  </ul>
   <p>
-    Phily Pro is sold through Apple's In-App Purchase system. Apple — not us — processes
-    your payment and manages your subscription. We never see or store your payment details;
-    the App only learns whether you currently have an active entitlement. Apple's handling
-    of your purchase is governed by
-    <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
+    Where we rely on your consent, you can withdraw it at any time. Email
+    <a href="mailto:lanxin.yan10@gmail.com">lanxin.yan10@gmail.com</a>. It's free, and we'll
+    reply within one month.
+  </p>
+  <p class="note">
+    <strong>Your right to object:</strong> Where we rely on legitimate interests, you can
+    object to how we use your data. Email us and we'll stop, unless we have compelling
+    legal grounds to continue.
   </p>
 
-  <h2>Data stored on your device</h2>
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>Your account.</strong> Tap the round button at the top of the gallery, then
+      <strong>Delete account</strong>. This deletes your account, and the feedback linked to
+      it, from our server.</li>
+    <li><strong>Feedback you sent without signing in.</strong> Email us with roughly when
+      you sent it and what it said, so we can find it.</li>
+    <li><strong>Permissions.</strong> You can turn off camera, microphone, photos, location
+      and notifications for Phily in your phone's Settings.</li>
+  </ul>
+
+  <h2>Complaints</h2>
   <p>
-    The App stores a small amount of information locally on your device only — for example,
-    the date your free trial began and whether you are subscribed — so it can apply your
-    entitlement. Removing the App removes this data.
+    If you're unhappy with how we've handled your data, email us with "Data protection
+    complaint" in the subject line. We'll confirm we've received it within 30 days, look
+    into it and tell you the outcome.
+  </p>
+  <p>
+    You can also complain to the Information Commissioner's Office (ICO) at
+    <a href="https://ico.org.uk/make-a-complaint/data-protection-complaints/">ico.org.uk</a>
+    or on 0303 123 1113. If you live in the EU, you can complain to your local data
+    protection authority.
   </p>
 
   <h2>Children's privacy</h2>
   <p>
-    The App is not directed to children under 13 and does not knowingly collect personal
-    information from them.
+    The App isn't aimed at children under 13, and we don't knowingly collect their personal
+    data. If you think a child has sent us some, email us and we'll delete it.
   </p>
 
   <h2>Changes to this policy</h2>
   <p>
-    We may update this policy from time to time. Changes will be posted on this page with a
-    new "Last updated" date.
+    If we change this policy, we'll update this page and the date at the top.
   </p>
 
-  <h2>Contact</h2>
-  <p>
-    Questions about this policy? Email
-    <a href="mailto:[lanxin.yan10@gmail.com]">[lanxin.yan10@gmail.com]</a>.
-  </p>
-
-  <footer>© [YEAR] [YOUR NAME / COMPANY]. All rights reserved.</footer>
+  <footer>© 2026 Lanxin Yan. All rights reserved.</footer>
 </main>
 </body>
 </html>
